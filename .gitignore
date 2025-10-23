@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+wrangler.toml.local
+.vscode/
+dist/
+logs/
+tmp/
+*.log
+.wrangler/

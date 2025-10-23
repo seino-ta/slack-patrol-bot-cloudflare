@@ -1,0 +1,26 @@
+name = "slack-patrol-worker-cf"
+main = "src/worker.js"
+compatibility_date = "2024-10-20"
+
+[vars]
+FLOOD_WINDOW_SEC = 30
+FLOOD_MAX_POSTS = 4
+COOLDOWN_SEC_USER = 300
+COOLDOWN_SEC_CHANNEL = 60
+LOG_TO_SHEETS = false
+LOG_VERBOSE = true
+WARNING_CHANNEL = ""
+
+# Cloudflare KV を使用する場合は以下のコメントを外し、実際の namespace ID に置き換えてください。
+# [[kv_namespaces]]
+# binding = "COOLDOWN_STORE"
+# id = "YOUR_COOLDOWN_NAMESPACE_ID"
+# preview_id = "YOUR_COOLDOWN_NAMESPACE_PREVIEW_ID"
+
+# [[kv_namespaces]]
+# binding = "HISTORY_STORE"
+# id = "YOUR_HISTORY_NAMESPACE_ID"
+# preview_id = "YOUR_HISTORY_NAMESPACE_PREVIEW_ID"
+
+[observability]
+enabled = true

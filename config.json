@@ -1,0 +1,20 @@
+{
+    "mode": "include",
+    "channels": [
+        "C09KF368VC5"
+    ],
+    "cooldown_sec_user": 0,
+    "cooldown_sec_channel": 0,
+    "flood_window_sec": 15,
+    "flood_max_posts": 3,
+    "rules": {
+        "no_mention": true,
+        "non_thread_reply": false,
+        "flood": false
+    },
+    "logging": {
+        "file": "logs/app.log",
+        "level": "debug",
+        "include_message": true
+    }
+}
